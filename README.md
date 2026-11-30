@@ -161,7 +161,7 @@ Algunas áreas de interés:
 
 ## 📊 Estadísticas de GitHub
 
-Todos mis repositorios son privados para mallar seguridad, actualmente solo tengo un repo de "muestra" de mi web. Las estadísticas no son acordes a la realidad.
+Todos mis repositorios son privados para mayor seguridad, actualmente solo tengo un repo de "muestra" de mi web. Las estadísticas no son acordes a la realidad.
 
 <div align="center">
 
@@ -171,18 +171,6 @@ Todos mis repositorios son privados para mallar seguridad, actualmente solo teng
 
 
 <img src="https://streak-stats.demolab.com?user=AntonioVeraNavarro&theme=tokyonight&hide_border=true&locale=es" width="70%" />
-
-</div>
-
----
-
-## 📈 Actividad y contribuciones
-
-Mi actividad en GitHub refleja mi evolución como desarrollador y los proyectos en los que voy trabajando.
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AntonioVeraNavarro&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
