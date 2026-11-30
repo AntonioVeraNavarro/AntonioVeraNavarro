@@ -158,8 +158,10 @@ Algunas áreas de interés:
 - Estructuras de datos y algoritmos.
 
 ---
-<!--
+
 ## 📊 Estadísticas de GitHub
+
+Todos mis repositorios son privados para mallar seguridad, actualmente solo tengo un repo de "muestra" de mi web. Las estadísticas no son acordes a la realidad.
 
 <div align="center">
 
@@ -185,7 +187,7 @@ Mi actividad en GitHub refleja mi evolución como desarrollador y los proyectos 
 </div>
 
 ---
--->
+
 ## 🎯 En qué estoy trabajando actualmente
 
 - 📘 Mejorando mis conocimientos de Java y Python.
